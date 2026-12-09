@@ -1,0 +1,6 @@
+# The Kaggle data is never committed: see README "Data" for how to download it.
+data/*
+!data/README.md
+submission.csv
+.ipynb_checkpoints/
+__pycache__/
